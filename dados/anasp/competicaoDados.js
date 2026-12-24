@@ -21,3 +21,5 @@ class competicaoDados {
         }
     }
 }
+
+export default competicaoDados;

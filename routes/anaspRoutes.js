@@ -1,11 +1,17 @@
 import express from 'express';
 
-import { competicaoLista } from '../controller/anaspController';
-import { setorLista } from '../controller/anaspController';
+import {
+    categoriaLista,
+    competicaoLista,
+    modalidadeLista,
+    setorLista } 
+from '../controller/anaspController';
 
 const router = express.Router();
 
+router.get('/categoriaLista', categoriaLista);
 router.get('/competicaoLista', competicaoLista);
+router.get('/modalidadeLista', modalidadeLista);
 router.get('/setorLista', setorLista);
 
 export default router;
