@@ -6,6 +6,7 @@ import jwt from 'jsonwebtoken';
 
 import bolaoRoutes from './routes/bolaoRoutes.js';
 import knationRoutes from './routes/knationRoutes.js';
+import anaspRoutes from './routes/anaspRoutes.js';
 
 import { JogadorLoginDto } from './model/jogadorLoginDto.js';
 import { loginToken } from './controller/bolaoController.js';
@@ -45,6 +46,7 @@ app.use(express.json());
 
 app.use("/bolao", bolaoRoutes);
 app.use("/knation", knationRoutes);
+app.use("/anasp", anaspRoutes);
 
 /*
 app.post('/bolao/login', async (req, res) => {
