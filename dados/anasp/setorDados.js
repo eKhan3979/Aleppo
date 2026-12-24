@@ -12,8 +12,8 @@ class setorDados {
             conn = await conexao.getConnection();
 
             const rows = await conn.query(sql);
-console.log(rows);
-            return rows;
+
+            return rows[0];
         } catch (e) {
             throw e;
         } finally {
