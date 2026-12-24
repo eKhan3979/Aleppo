@@ -5,7 +5,7 @@ import {
     competicaoLista,
     modalidadeLista,
     setorLista } 
-from '../controller/anaspController';
+from '../controller/anaspController.js';
 
 const router = express.Router();
 

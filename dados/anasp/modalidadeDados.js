@@ -1,4 +1,4 @@
-import conexao from "../conexao";
+import conexao from "../conexao.js";
 
 class modalidadeDados {
     constructor() { }
