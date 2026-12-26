@@ -3,7 +3,10 @@ import express from 'express';
 import {
     categoriaLista,
     competicaoLista,
+    competicaoProgramacao,
+    competicaoSetorAtletas,
     modalidadeLista,
+    setorInscricoes,
     setorLista } 
 from '../controller/anaspController.js';
 
@@ -11,7 +14,10 @@ const router = express.Router();
 
 router.get('/categoriaLista', categoriaLista);
 router.get('/competicaoLista', competicaoLista);
+router.get('/competicaoProgramacao/:idCompeticao', competicaoProgramacao);
+router.get('/competicaoSetorAtletas/:idCompeticao/:idSetor', competicaoSetorAtletas);
 router.get('/modalidadeLista', modalidadeLista);
+router.get('/setorInscricoes/:idCompeticao/:idSetor/:idCategoria', setorInscricoes);
 router.get('/setorLista', setorLista);
 
 export default router;

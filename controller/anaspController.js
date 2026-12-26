@@ -16,7 +16,7 @@ export const categoriaLista = (req, res) => {
                 erro: erro.message
             });
         }
-    })
+    })();
 };
 
 export const competicaoLista = (req, res) => {
@@ -35,6 +35,41 @@ export const competicaoLista = (req, res) => {
     })();
 };
 
+export const competicaoProgramacao = (req, res) => {
+    (async() => {
+        try {
+            const dados = new competicaoDados();
+            const idCompeticao = req.params.idCompeticao;
+
+            const rows = await dados.competicaoProgramacao(idCompeticao);
+
+            res.status(200).json(rows);
+        } catch (erro) {
+            res.status(500).json({
+                erro: erro.message
+            });
+        }
+    })();
+};
+
+export const competicaoSetorAtletas = (req, res) => {
+    (async() => {
+        try {
+            const dados = new competicaoDados();
+            const idCompeticao = req.params.idCompeticao;
+            const idSetor = req.params.idSetor;
+
+            const rows = await dados.competicaoSetorAtletas(idCompeticao, idSetor);
+
+            res.status(200).json(rows);
+        } catch (erro) {
+            res.status(500).json({
+                erro: erro.message
+            });
+        } 
+    })();
+};
+
 export const modalidadeLista = (req, res) => {
     (async() => {
         try {
@@ -48,8 +83,27 @@ export const modalidadeLista = (req, res) => {
                 erro: erro.message
             });
         }
-    });
+    })();
 }
+
+export const setorInscricoes = (req, res) => {
+    (async() => {
+        try {
+            const dados = new setorDados();
+            const idCompeticao = req.params.idCompeticao;
+            const idSetor = req.params.idSetor;
+            const idCategoria = req.params.idCategoria;
+
+            const rows = await dados.setorInscricoes(idCompeticao, idSetor, idCategoria);
+
+            res.status(200).json(rows);
+        } catch (erro) {
+            res.status(500).json({
+                erro: erro.message
+            });
+        }
+    })();
+};
 
 export const setorLista = (req, res) => {
     (async() => {

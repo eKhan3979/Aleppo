@@ -11,7 +11,7 @@ class categoriaDados {
 
             conn = await conexao.getConnection();
 
-            const rows = conn.query(sql);
+            const rows = await conn.query(sql);
 
             return rows[0];
         } catch (e) {
