@@ -19,6 +19,22 @@ export const categoriaLista = (req, res) => {
     })();
 };
 
+export const categoriaValueLabel = (req, res) => {
+    (async() => {
+        try {
+            const dados = new categoriaDados();
+
+            const rows = await dados.categoriaValueLabel();
+console.log(rows);
+            res.status(200).json(rows);
+        } catch (erro) {
+            res.status(500).json({
+                erro: erro.message
+            });
+        }
+    })();
+}
+
 export const competicaoLista = (req, res) => {
     (async() => {
         try {

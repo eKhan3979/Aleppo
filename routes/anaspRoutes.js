@@ -2,6 +2,7 @@ import express from 'express';
 
 import {
     categoriaLista,
+    categoriaValueLabel,
     competicaoLista,
     competicaoProgramacao,
     competicaoSetorAtletas,
@@ -13,6 +14,7 @@ from '../controller/anaspController.js';
 const router = express.Router();
 
 router.get('/categoriaLista', categoriaLista);
+router.get('/categoriaValueLabel', categoriaValueLabel);
 router.get('/competicaoLista', competicaoLista);
 router.get('/competicaoProgramacao/:idCompeticao', competicaoProgramacao);
 router.get('/competicaoSetorAtletas/:idCompeticao/:idSetor', competicaoSetorAtletas);
