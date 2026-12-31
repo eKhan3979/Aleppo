@@ -127,7 +127,7 @@ export const setorCompeticaoLista = (req, res) => {
 
             const rows = await dados.setorCompeticaoLista(idCompeticao);
 
-            res.status(500).json(rows);
+            res.status(200).json(rows);
         } catch (erro) {
             res.status(500).json({
                 erro: erro.message
