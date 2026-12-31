@@ -118,6 +118,24 @@ export const modalidadeLista = (req, res) => {
     })();
 }
 
+export const setorCompeticaoLista = (req, res) => {
+    (async() => {
+        try {
+            const dados = new setorDados();
+
+            const idCompeticao = req.params.idCompeticao;
+
+            const rows = await dados.setorCompeticaoLista(idCompeticao);
+
+            res.status(500).json(rows);
+        } catch (erro) {
+            res.status(500).json({
+                erro: erro.message
+            });
+        }
+    })();
+};
+
 export const setorInscricoes = (req, res) => {
     (async() => {
         try {
