@@ -5,6 +5,7 @@ import {
     categoriaValueLabel,
     competicaoLista,
     competicaoProgramacao,
+    competicaoValueLabel,
     competicaoSetorAtletas,
     modalidadeLista,
     setorInscricoes,
@@ -17,6 +18,7 @@ router.get('/categoriaLista', categoriaLista);
 router.get('/categoriaValueLabel', categoriaValueLabel);
 router.get('/competicaoLista', competicaoLista);
 router.get('/competicaoProgramacao/:idCompeticao', competicaoProgramacao);
+router.get('/competicaoValueLabel', competicaoValueLabel);
 router.get('/competicaoSetorAtletas/:idCompeticao/:idSetor', competicaoSetorAtletas);
 router.get('/modalidadeLista', modalidadeLista);
 router.get('/setorInscricoes/:idCompeticao/:idSetor/:idCategoria', setorInscricoes);

@@ -25,7 +25,7 @@ export const categoriaValueLabel = (req, res) => {
             const dados = new categoriaDados();
 
             const rows = await dados.categoriaValueLabel();
-console.log(rows);
+
             res.status(200).json(rows);
         } catch (erro) {
             res.status(500).json({
@@ -41,6 +41,22 @@ export const competicaoLista = (req, res) => {
             const dados = new competicaoDados();
 
             const rows = await dados.competicaoLista();
+
+            res.status(200).json(rows);
+        } catch (erro) {
+            res.status(500).json({
+                erro: erro.message
+            });
+        }
+    })();
+};
+
+export const competicaoValueLabel = (req, res) => {
+    (async() => {
+        try {
+            const dados = new competicaoDados();
+            
+            const rows = await dados.competicaoValueLabel();
 
             res.status(200).json(rows);
         } catch (erro) {
